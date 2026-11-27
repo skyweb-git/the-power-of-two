@@ -1,0 +1,23 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.home__logo-wrap {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.home__logo {
+  display: block;
+  width: min(70vw, 32rem);
+  height: auto;
+  opacity: 0.04;
+  pointer-events: none;
+  user-select: none;
+}

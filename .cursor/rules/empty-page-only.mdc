@@ -1,0 +1,13 @@
+---
+description: Keep the page empty; implement only what is explicitly requested
+alwaysApply: true
+---
+
+# Empty Page — No Unrequested Content
+
+- Implement only what the current prompt explicitly requests.
+- Do not add text, headings, buttons, cards, navigation, sidebars, forms, images, placeholders, demos, or decorative UI unless asked.
+- Do not add AI tags, generated-by comments, watermarks, badges, or any metadata not specified in the prompt.
+- Do not invent copy, features, gradients, or colours outside the brand palette (`#0B4D8B`, `#2D2F33`, `#FFFFFF`).
+- Do not implement backend or admin until those phases are requested.
+- Prefer leaving the page blank over filling it with assumptions.
