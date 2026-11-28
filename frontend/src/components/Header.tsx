@@ -15,23 +15,24 @@ function Header() {
 
         <div className="header__brand">
           <h1 className="header__title">
-            <span className="header__title-muted">The</span>{' '}
-            <span className="header__title-accent">Power</span>{' '}
-            <span className="header__title-muted">Of</span>{' '}
+            <span className="header__title-muted">The</span>
+            <span className="header__title-accent">Power</span>
+            <span className="header__title-muted">Of</span>
             <span className="header__title-accent">Two</span>
           </h1>
-          <p className="header__tagline">
-            <span className="header__tagline-line" aria-hidden="true" />
-            <span className="header__tagline-text">
-              Clarity. Credibility. Insight.
+          <div className="header__names">
+            <p className="header__name">P.S. Jayaram</p>
+            <span className="header__name-dot" aria-hidden="true">
+              ·
             </span>
-            <span className="header__tagline-line" aria-hidden="true" />
-          </p>
+            <p className="header__name">Suresh Dharur</p>
+          </div>
         </div>
 
-        <div className="header__names">
-          <p className="header__name">P.S. Jayaram</p>
-          <p className="header__name">Suresh Dharur</p>
+        <div className="header__tagline-box">
+          <p className="header__tagline-line header__tagline-line--center">Credibility</p>
+          <p className="header__tagline-line header__tagline-line--center">Clarity</p>
+          <p className="header__tagline-line header__tagline-line--center">Insight</p>
         </div>
       </div>
     </header>

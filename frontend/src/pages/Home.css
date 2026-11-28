@@ -1,4 +1,5 @@
 .home {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -10,12 +11,12 @@
   flex: 1;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
+  padding: 2cqw;
 }
 
 .home__logo {
   display: block;
-  width: min(70vw, 32rem);
+  width: 33.3cqw;
   height: auto;
   opacity: 0.04;
   pointer-events: none;

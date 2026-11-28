@@ -1,33 +1,37 @@
 .header {
-  --header-box-height: 5.5rem;
+  --box: 8.73cqw;
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
-  padding: 1.25rem 1.5rem;
+  padding: 1.3cqw 2.35cqw;
 }
 
 .header__row {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
+  gap: 1.2cqw;
   width: 100%;
 }
 
-.header__logo-box {
+.header__logo-box,
+.header__tagline-box {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: var(--header-box-height);
-  height: var(--header-box-height);
-  min-height: var(--header-box-height);
-  max-height: var(--header-box-height);
-  padding: 0.3rem;
-  border: 2px solid var(--text-color);
+  width: var(--box);
+  height: var(--box);
+  aspect-ratio: 1;
+  border: max(1px, 0.13cqw) solid var(--text-color);
   background-color: var(--background-color);
-  flex-shrink: 0;
   box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.header__logo-box {
+  padding: 0.4cqw;
   overflow: hidden;
 }
 
@@ -42,128 +46,79 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   flex: 1;
+  height: var(--box);
+  max-height: var(--box);
   min-width: 0;
   text-align: center;
+  gap: 0.4cqw;
 }
 
 .header__title {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.32em;
   margin: 0;
-  height: var(--header-box-height);
+  max-width: 100%;
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 700;
-  font-size: var(--header-box-height);
+  font-size: 6.81cqw;
   line-height: 1;
   letter-spacing: 0.02em;
   text-transform: uppercase;
   white-space: nowrap;
 }
 
-.header__title-muted {
-  color: var(--text-color);
-}
-
+.header__title-muted,
 .header__title-accent {
-  color: var(--primary-color);
-}
-
-.header__tagline {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  margin: 0.55rem auto 0;
-  width: min(100%, 22rem);
-}
-
-.header__tagline-line {
-  flex: 1;
-  height: 1px;
-  background-color: var(--text-color);
-  opacity: 0.45;
-}
-
-.header__tagline-text {
   color: var(--text-color);
-  font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 700;
-  font-size: clamp(0.7rem, 1.4vw, 0.95rem);
-  letter-spacing: 0.04em;
-  white-space: nowrap;
 }
 
 .header__names {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
   justify-content: center;
-  gap: 0.15rem;
-  width: auto;
-  height: var(--header-box-height);
-  min-height: var(--header-box-height);
-  max-height: var(--header-box-height);
-  padding: 0 1.1rem;
-  border: 2px solid var(--text-color);
-  background-color: var(--background-color);
-  box-sizing: border-box;
-  flex-shrink: 0;
-  overflow: hidden;
+  gap: 1.4cqw;
+  margin-top: 0;
 }
 
+.header__name-dot,
 .header__name {
   margin: 0;
   color: var(--text-color);
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 700;
-  font-size: 1.35rem;
-  line-height: 1.15;
+  font-size: 2.07cqw;
+  line-height: 1;
+}
+
+.header__name {
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  text-align: right;
+  text-align: center;
 }
 
-@media (max-width: 1100px) {
-  .header {
-    --header-box-height: 4.25rem;
-  }
-
-  .header__name {
-    font-size: 1.05rem;
-  }
+.header__tagline-box {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 0.35cqw;
+  padding: 0.45cqw 0.35cqw;
+  container-type: inline-size;
 }
 
-@media (max-width: 720px) {
-  .header {
-    --header-box-height: 3.75rem;
-    padding: 1rem;
-  }
-
-  .header__row {
-    flex-wrap: wrap;
-    height: auto;
-    row-gap: 0.75rem;
-  }
-
-  .header__brand {
-    order: 3;
-    width: 100%;
-    flex: 1 0 100%;
-    height: auto;
-  }
-
-  .header__title {
-    font-size: clamp(1.4rem, 7vw, 2.2rem);
-    height: auto;
-    white-space: normal;
-  }
-
-  .header__names {
-    padding: 0 0.75rem;
-  }
-
-  .header__name {
-    font-size: 0.95rem;
-  }
+.header__tagline-line {
+  margin: 0;
+  width: 100%;
+  color: var(--text-color);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  font-size: 18.5cqi;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
 }
